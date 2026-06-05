@@ -1,0 +1,81 @@
+{
+    "intro": "I am passionate about building modern web applications, Web3 platforms, and exceptional user experiences. I continuously learn new technologies and best practices to create scalable, high-performance, and user-friendly products. These are the technologies, frameworks, and tools I work with regularly:",
+    "skills": [
+    {
+    "title": "Languages & Core Technologies",
+    "items": [
+    {
+    "icon": "images/skills/js.png",
+    "title": "JavaScript"
+    },
+    {
+    "icon": "images/skills/typescript.png",
+    "title": "TypeScript"
+    },
+    {
+    "icon": "images/skills/html.png",
+    "title": "HTML5"
+    },
+    {
+    "icon": "images/skills/css.png",
+    "title": "CSS3"
+    },
+    {
+    "icon": "images/skills/restapi copy.jpg",
+    "title": "REST APIs"
+    }
+    ]
+    },
+    {
+    "title": "Frameworks & Libraries",
+    "items": [
+    {
+    "icon": "images/skills/react.png",
+    "title": "React.js"
+    },
+    {
+    "icon": "images/skills/next copy.png",
+    "title": "Next.js"
+    },
+    {
+    "icon": "images/skills/redux copy.webp",
+    "title": "Redux Toolkit"
+    },
+    {
+    "icon": "images/skills/tail copy.png",
+    "title": "Tailwind CSS"
+    },
+    {
+    "icon": "images/skills/mui copy.png",
+    "title": "Material UI"
+    }
+    ]
+    },
+    {
+    "title": "Web3 & Development Tools",
+    "items": [
+    {
+    "icon": "images/skills/web3 copy.png",
+    "title": "Web3"
+    },
+    {
+    "icon": "images/skills/wagmi copy.png",
+    "title": "Wagmi"
+    },
+    {
+    "icon": "images/skills/git.png",
+    "title": "Git"
+    },
+    {
+    "icon": "images/skills/gith copy.jpg",
+    "title": "GitHub"
+    },
+    {
+    "icon": "images/skills/vercel copy.png",
+    "title": "Vercel"
+    }
+    ]
+    }
+    ]
+    }
+    

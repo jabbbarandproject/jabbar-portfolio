@@ -1,0 +1,44 @@
+
+{
+  "experiences": [
+    {
+      "title": "Front-End Developer",
+      "subtitle": "Quecko",
+      "workType": "Full-time",
+      "workDescription": [
+        "Developed and maintained modern Web3 applications using **React.js**, **Next.js**, and **TypeScript**.",
+        "Built responsive user interfaces for **Rain.trade** and **Rain One** with seamless wallet connectivity and blockchain interactions.",
+        "Integrated **Wagmi**, **Viem**, and Web3 technologies for transaction signing, wallet management, and real-time blockchain data.",
+        "Collaborated with designers, backend developers, and product teams to deliver high-quality production-ready applications.",
+        "Optimized application performance, responsiveness, and user experience across desktop and mobile devices."
+      ],
+      "dateText": "09/2025 – Present"
+    },
+    {
+      "title": "Front-End Developer",
+      "subtitle": "Blockmob Labs",
+      "workType": "Full-time",
+      "workDescription": [
+        "Built scalable front-end applications using **React.js**, **JavaScript**, **TypeScript**, **Redux Toolkit**, and **Tailwind CSS**.",
+        "Integrated REST APIs using **Axios** and implemented efficient state management solutions.",
+        "Worked on multiple live projects including **Naitram**, **EvocxToken**, **Buzzmi**, **Magnus Capital**, and **Skainet**.",
+        "Delivered pixel-perfect responsive interfaces and improved overall application performance.",
+        "Participated in Agile development processes, code reviews, and production deployments."
+      ],
+      "dateText": "10/2024 – 09/2025"
+    },
+    {
+      "title": "Front-End Developer",
+      "subtitle": "Freelance",
+      "workType": "Freelance",
+      "workDescription": [
+        "Developed custom business websites and web applications for international clients.",
+        "Created responsive and SEO-friendly websites using **Next.js**, **React.js**, and **Tailwind CSS**.",
+        "Built and maintained projects including **World Flourishing Organization** and **CodeFloors**.",
+        "Collaborated directly with clients to gather requirements and deliver tailored digital solutions."
+      ],
+      "dateText": "2024 – Present"
+    }
+  ]
+}
+

@@ -1,0 +1,101 @@
+{
+    "projects": [
+      {
+        "image": "images/projects/rain1 copy.png",
+        "title": "Rain.trade",
+        "bodyText": "- Advanced Web3 trading platform built with **React.js**, **Next.js**, and **TypeScript**.\n- Implemented wallet connectivity, blockchain transactions, and real-time market interactions.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "https://rain.trade/"
+          }
+        ],
+        "tags": ["React.js", "Next.js", "TypeScript", "Web3"]
+      },
+      {
+        "image": "images/projects/rainone copy.png",
+        "title": "Rain One",
+        "bodyText": "- Modern blockchain ecosystem platform with secure onboarding and Web3 integrations.\n- Built scalable front-end architecture for trading and crypto wallet connectivity.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "https://www.rain.one/",
+            "image": "images/projects/rain1 copy.png"
+          }
+        ],
+        "tags": ["React.js", "Next.js", "Blockchain", "Web3"]
+      },
+      {
+       "image": "images/projects/wfop copy.png",
+        "title": "World Flourishing Organization",
+        "bodyText": "- Professional organizational website focused on global initiatives and community engagement.\n- Developed responsive layouts, modern UI components, and optimized user experience.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "https://worldflourishing.com/"
+          }
+        ],
+        "tags": ["Next.js", "React.js", "Tailwind CSS"]
+      },
+      {
+        "image": "images/projects/cf copy.png",
+        "title": "CodeFloors",
+        "bodyText": "- Software company portfolio website showcasing services, expertise, and achievements.\n- Built with modern responsive design, clean architecture, and optimized performance.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "https://www.codefloors.com/"
+          }
+        ],
+        "tags": ["Next.js", "React.js", "Portfolio"]
+      },
+      {
+        "image": "images/projects/task copy.png",
+        "title": "Task Management App",
+        "bodyText": "- Modern task management application with task creation, categorization, and status tracking.\n- Built using React.js with clean architecture, responsive UI, and optimized performance.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "https://cplus-kappa.vercel.app/"
+          }
+        ],
+        "tags": ["React.js", "JavaScript", "Task Management", "Vercel"]
+      },
+      {
+        "image": "images/projects/magnus copy.png",
+        "title": "Magnus Capital",
+        "bodyText": "- Financial and investment platform featuring modern dashboards and responsive interfaces.\n- Focused on performance optimization, seamless user experience, and clean design.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "#"
+          }
+        ],
+        "tags": ["React.js", "Dashboard", "Finance"]
+      },
+      {
+        "image": "images/projects/nait copy.png",
+        "title": "Naitram",
+        "bodyText": "- AI-powered chatbot platform with API integrations and smooth conversational experiences.\n- Designed intuitive user interfaces, optimized application performance, and clean code.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "#"
+          }
+        ],
+        "tags": ["React.js", "AI", "API Integration"]
+      },
+      {
+        "image": "images/projects/evox copy.png",
+        "title": "Evox Network",
+        "bodyText": "- Social media mini application with posts, likes, comments, and real-time interactions.\n- Developed reusable React components, mobile-first responsive layouts, and clean architecture.",
+        "links": [
+          {
+            "text": "Live",
+            "href": "#"
+          }
+        ],
+        "tags": ["React.js", "Social Media", "Web App"]
+      }
+    ]
+  }

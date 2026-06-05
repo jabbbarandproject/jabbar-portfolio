@@ -1,0 +1,24 @@
+
+{
+  "education": [
+    {
+      "title": "Sep 2021 - Aug 2023",
+      "cardTitle": "Master of Computer Science",
+      "cardSubtitle": "GC University Faisalabad, Pakistan",
+      "cardDetailedText": "Completed advanced coursework in Software Engineering, Data Structures, Algorithms, Web Technologies, Blockchain, and Artificial Intelligence. Developed strong expertise in modern web development and software architecture.",
+      "icon": {
+        "src": "images/education/gcuf.png"
+      }
+    },
+    {
+      "title": "Sep 2019 - Aug 2021",
+      "cardTitle": "Associate Degree in Computer Science",
+      "cardSubtitle": "GC University Faisalabad, Pakistan",
+      "cardDetailedText": "Built a strong foundation in Programming, Databases, Object-Oriented Programming, Web Development, and Software Design Principles through practical projects and academic coursework.",
+      "icon": {
+        "src": "images/education/gcuf.png"
+      }
+    }
+  ]
+}
+
